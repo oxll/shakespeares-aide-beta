@@ -27,6 +27,7 @@ body {
   overflow: hidden;
 }
 
+
 canvas {
   position: fixed;
   z-index: 2;
